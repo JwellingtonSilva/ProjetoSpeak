@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    /* background-color: rgb(193, 227, 242); */
+    list-style: none;
+    text-decoration: none;
+}
+
+body{
+    font-family: 'Kdam Thmor Pro', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#logo{
+    width: 130px;
+    height: auto;
+    border-radius: 50%;
+}
+
+header{
+    background-color:#bb1819;
+    color:black;
+    padding: 20px 0px;
+    height: 90px;
+    width: 100wv;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;    
+    
+}
+
+header.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;      
+    
+}
+/* 
+header h1 {
+    margin:0;
+} */
+
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    
+}
+
+nav ul li{
+    margin-left: 20px;
+    width: 50%;
+}
+
+nav ul li a{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 19px;
+    transition: .5s;
+}
+
+nav ul li a:hover{
+    color:white;
+}
+
+.section{
+    padding: 60px 0px;
+    text-align: justify;
+    background-image:linear-gradient(rgba(219, 174, 174, 0.8),rgba(219, 174, 174, 0.8)) ,url(../img/imagefundo.jpg);
+}
+
+u{
+    text-decoration: underline;
+}
+
+.container{
+    width: 80%;
+    margin:0 auto;
+}
+.modals-list{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.modal{
+    width: 30%;
+    padding: 20px;
+    border:1px solid #bb1819;
+    border-radius: 5px;
+    margin:10px 0;    
+}
+
+.modals-list .modal .image-infantil{    
+    width: 100%;
+    height: 450px;    
+    margin-top: 0 auto;
+    margin-bottom: 1rem;    
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;   
+    cursor: pointer; 
+    transition: 1s;    
+}
+
+.modals-list .modal .image-infantil:hover{    
+    transform: scale(1.05);
+}
+
+
+.modals-list .modal .image-teens{    
+    width: 100%;
+    height: 450px;    
+    margin-top: 0 auto;
+    margin-bottom: 1rem;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;    
+    cursor: pointer; 
+    transition: 1s;   
+}
+
+.modals-list .modal .image-teens:hover{    
+    transform: scale(1.05);
+}
+
+
+.modals-list .modal .image-adultos{    
+    width: 100%;
+    height: 450px;    
+    margin-top: 0 auto;
+    margin-bottom: 1rem;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;  
+    cursor: pointer; 
+    transition: 1s;     
+}
+
+.modals-list .modal .image-adultos:hover{    
+    transform: scale(1.05);
+}
+
+/* Seção Contatos */
+
+/* Contatos */
+
+.contatos {
+    width: 100%;
+    background-color: #1f1e1f;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding-bottom: 4rem;
+}
+
+.contatos h3{
+    font-size: 2rem;
+    margin-bottom: 1.5rem;    
+}
+
+.contatos-secao {
+    width: 650px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;    
+}
+
+.contatos-secao i{
+    margin-right: 1rem;
+}
+
+.contatos-secao div {
+    cursor: pointer;
+    transition: all 200ms ease-in;
+}
+
+.contatos-secao div:hover{
+    color:#ffc506
+}
+
+
+
+footer{
+    background-color: #333;
+    color:white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+} 
+
+form label{
+    display: block;
+    margin: 10px 0 5px;
+}
+
+form input, form textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+form button{
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover{
+    background-color: #555;
+}
+
+.botao-whatsapp{
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right:25px;
+    background-color: green;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    z-index: 1000;
+    box-shadow: 1px 2px 5px green;
+}
+
+.fa-whatsapp{
+    margin-top: 15px;
+    color: #fff;
+}
